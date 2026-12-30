@@ -12,6 +12,8 @@
 | `data/frequency_monthly.csv` | 단어, 장르, 연월 | 630,983 |
 | `data/frequency_by_topic.csv` | 단어, 장르, 주제 | 147,754 |
 
+혼성어 판별에 사용한 프롬프트의 최종 판은 `prompts/blend_judgment_v6.md`에 있다.
+
 형태가 같아도 원형식이 다르면 행을 나누었으므로 `kbdb.csv`의 행 수는 단어의 수보다 많다. 문자 부호화 방식은 UTF-8(BOM 포함)이다.
 
 ## `kbdb.csv`의 항목
